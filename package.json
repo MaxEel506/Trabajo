@@ -1,0 +1,23 @@
+{
+  "name": "tlabajo-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "seed:admin": "node src/seedAdmin.js",
+    "test": "node --test",
+    "check": "node --check src/config.js && node --check src/auth.js && node --check src/models/Admin.js && node --check src/models/User.js && node --check src/models/AccessLog.js && node --check src/server.js && node --check src/seedAdmin.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^6.0.0",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.6.1",
+    "graphql": "^17.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.0.0"
+  }
+}
